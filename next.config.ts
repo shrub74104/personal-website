@@ -1,7 +1,12 @@
 import type { NextConfig } from "next";
+import { basePath } from "./src/lib/site-config";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  output: "export",
+  basePath,
+  images: {
+    unoptimized: true,
+  },
 };
 
 export default nextConfig;
